@@ -1,0 +1,21 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# User data — never commit (contains audio clips and database)
+data/
+work/
+
+# Built installer binary (regenerate with ISCC.exe GLPTracker.iss)
+dist/
+
+# Temporary audio conversion working directory
+_wav_tmp/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
